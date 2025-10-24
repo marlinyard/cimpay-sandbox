@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CIMpay Dashboard</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f4f4f4; }
+    .sidebar { width: 200px; background: #003366; color: white; height: 100vh; position: fixed; padding: 20px; }
+    .sidebar h2 { margin-top: 0; }
+    .sidebar a { color: white; display: block; margin: 10px 0; text-decoration: none; }
+    .main { margin-left: 220px; padding: 20px; }
+    .card { background: white; padding: 20px; margin-bottom: 20px; border-radius: 8px; box-shadow: 0 0 8px rgba(0,0,0,0.05); }
+    .cards { display: flex; gap: 20px; flex-wrap: wrap; }
+    .card h3 { margin-top: 0; }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>CIMpay</h2>
+    <a href="#">Dashboard</a>
+    <a href="#">Transactions</a>
+    <a href="#">Payouts</a>
+    <a href="#">Reports</a>
+    <a href="/">Logout</a>
+  </div>
+  <div class="main">
+    <h1>Welcome, Merchant</h1>
+    <div class="cards">
+      <div class="card">
+        <h3>Net Balance</h3>
+        <p>$1,245.00 USD</p>
+      </div>
+      <div class="card">
+        <h3>Total Transactions</h3>
+        <p>37</p>
+      </div>
+      <div class="card">
+        <h3>Pending Payouts</h3>
+        <p>$300.00 USD</p>
+      </div>
+    </div>
+    <div class="card">
+      <h3>Overview Chart (Coming Soon)</h3>
+      <p>[Placeholder for chart]</p>
+    </div>
+  </div>
+</body>
+</html>
